@@ -1,0 +1,26 @@
+# Core FastAPI and web dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+pydantic==1.10.13
+
+# Basic data processing
+numpy==1.24.3
+requests==2.31.0
+Pillow==9.5.0
+
+# Simple geospatial (avoiding complex dependencies)
+shapely==2.0.1
+
+# Basic plotting
+matplotlib==3.7.2
+
+# Scientific computing
+scipy==1.11.4
+
+# Database and storage
+aiofiles==23.2.0
+
+# Development and testing
+pytest==7.4.3
